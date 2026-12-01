@@ -1,0 +1,4 @@
+LIBRARY PowerGuardHooks
+EXPORTS
+    PowerGuardInstallShutdownHooks @1
+    PowerGuardGetPowerPrivilegeCounts @2
